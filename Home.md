@@ -97,3 +97,10 @@ class App extends Component {
 export default App;
 
 ```
+
+## Learnt
+How to install and apply
+
+* Bootstrap
+* Google fonts
+* How to apply css to a certain component
